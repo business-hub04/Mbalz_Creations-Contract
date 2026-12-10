@@ -41,6 +41,29 @@ header{
   color:var(--accent);
 }
 
+.menu-toggle{
+  font-size:1.5rem;
+  cursor:pointer;
+}
+
+.menu-links{
+  display:none;
+  position:absolute;
+  top:60px;
+  right:20px;
+  background:#fffdfe;
+  border-radius:8px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+  flex-direction:column;
+}
+
+.menu-links a{
+  padding:10px 15px;
+  text-decoration:none;
+  color:black;
+}
+
+
 .container{
   max-width:900px;
   margin:120px auto 40px auto;
@@ -49,6 +72,47 @@ header{
   border-radius:12px;
   box-shadow:0 5px 20px rgba(0,0,0,0.08);
 }
+
+.menu-toggle {
+  font-size: 1.8rem;
+  cursor: pointer;
+  background: black;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.menu-links {
+  display: none;
+  flex-direction: column;
+  background: rgb(255, 119, 194);
+  position: absolute;
+  top: 60px;
+  right: 10px;
+  width: 180px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+.menu-links a {
+  padding: 12px;
+  text-decoration: none;
+  color: black;
+  border-bottom: 1px solid #eee;
+}
+nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: all 0.3s ease-in-out;
+    }
+nav a:hover {
+      color: var(--gold);
+      transform: scale(1.1);
+    }
+
 .top-section{
   display:flex;
   justify-content:space-between;
@@ -138,6 +202,9 @@ button:hover{
 
 <header>
   <div class="logo">Mbalz_Creations</div>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <nav id="menu-links" class="menu-links">
+    <a href="contract.html">Sign Contract</a>
   </nav>
 </header>
 
@@ -162,8 +229,8 @@ button:hover{
 
 <h1>WEBSITE DEVELOPMENT & HOSTING AGREEMENT</h1>
 
-<p><strong>Company:</strong> Abstract Earth</p>
-<p><strong>Client Representative:</strong> Mpumelelo Mahlangu</p>
+<p><strong>Company:</strong> Mamello Ke Katlego Academy</p>
+<p><strong>Client Representative:</strong> Tebogo Makgoke (Principal)</p>
 <p><strong>Developer:</strong> Mbali Mahlangu</p>
 
 <h2>Project Summary</h2>
@@ -173,32 +240,32 @@ button:hover{
 
 <tr>
 <td>Project Requested</td>
-<td>5-Page E-Commerce Website </td>
+<td>A 5-Page Mamello Ke Katlego Academy Website </td>
 </tr>
 
 <tr>
 <td>Total Development Fee</td>
-<td>R1,700 (Amount broken down R1,500 for website + R200 for domain & hosting)</td>
+<td>R4,500 (Amount broken down R4,300 for website + R200 for domain & hosting)</td>
 </tr>
 
 <tr>
 <td>Deposit Required (60%)</td>
-<td>R1,020 – Before Work Begins</td>
+<td>R2,700 – Before Work Begins (Securing Website Spot)</td>
 </tr>
 
 <tr>
 <td>Final Payment (40%)</td>
-<td>R680 – Before Website Goes Live</td>
+<td>R1,800 – Before Website Goes Live (Final updates done at this stage)</td>
 </tr>
 
 <tr>
 <td>Domain Registration</td>
-<td>R100(Once Off)</td>
+<td>R200(Once Off)</td>
 </tr>
 
 <tr>
 <td>Monthly Hosting</td>
-<td>R 100 per month</td>
+<td>R 200 per month</td>
 </tr>
 
 <tr>
@@ -211,7 +278,7 @@ button:hover{
 <h3>Hosting Responsibility</h3>
 <p>
 The Developer will host the website for the Client in the first month & pay for the hosting.
-From the following month, the Client will be responsible for paying the hosting fee of <strong>R100 per month</strong>.
+From the following month, the Client will be responsible for paying the hosting fee of <strong>R200 per month</strong>.
 Failure to pay may result in website suspension.
 </p>
 </div>
@@ -224,7 +291,7 @@ Failure to pay may result in website suspension.
 
 <div class="checkbox">
 <input type="checkbox" id="agree">
-<label for="agree"> I confirm that I have read and agree to all terms stated above.</label>
+<label for="agree"> I (Tebogo Makgoke) the principal at Mamello Ke Katlego Academy confirm that I have read and agree to all terms stated above.</label>
 </div>
 
 <h4>Signature</h4>
@@ -305,6 +372,10 @@ window.addEventListener('click', function(e) {
 
 </body>
 </html>
+
+
+
+
 
 
 
